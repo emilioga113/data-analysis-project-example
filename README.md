@@ -1,5 +1,6 @@
 # Statistical Analysis Portfolio Project
 
+This project demonstrates reproducible statistical analysis and collaborative research workflows using synthetic data.
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Tests](https://img.shields.io/badge/tests-13%20passing-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
